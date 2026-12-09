@@ -24,9 +24,9 @@ jobs:
 
           expected_pin = {
               "repository": "philipbankier/agent-contribution-kit",
-              "tag": "v0.1.0-dev.5",
-              "asset": "agent-contribution-kit-0.1.0-dev.5.zip",
-              "sha256": "b22044d2795034e0b43705e0b946eef10ea7e2f78c33ff32b674b059f183f0ca"
+              "tag": "v0.1.0-dev.6",
+              "asset": "agent-contribution-kit-0.1.0-dev.6.zip",
+              "sha256": "38edca8f090d868f6984347fdbc28fb26a1a0b8a9613ead3585adb625a76ea46"
           }
           tasks = {
               "tasks/cagematch-hand/original-seed-v1": [
@@ -58,5 +58,5 @@ jobs:
                   raise SystemExit('Task or seed digest mismatch in ' + directory)
               if json.loads(task)['seed']['sha256'] != seed_hash:
                   raise SystemExit('Task points to another seed in ' + directory)
-          print('Verified all three task definitions, seeds and the dev.5 release pin.')
+          print('Verified all three task definitions, seeds and the dev.6 release pin.')
           PYTHON

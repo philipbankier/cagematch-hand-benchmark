@@ -10,7 +10,9 @@ Build an articulated adult hand in Blender, then show what it can actually do. T
 
 ## Make a contribution
 
-Choose an exact revision above and give your agent the [joining prompt](JOIN.md). The project pins Agent Contribution Kit `0.1.0-dev.5`. Use a native subscription client you already have access to. Read the seed before the run and give the scored client a fresh workspace.
+Choose an exact revision above and give your agent the [joining prompt](JOIN.md). The project pins Agent Contribution Kit `0.1.0-dev.6`. Use a native subscription client you already have access to. Read the seed before the run and give the scored client a fresh workspace.
+
+For Codex, use a separate signed-in profile and review the new workspace hooks. Follow the verified kit’s joining instructions to check the native prompt for extra skills or instructions before launch. Keep your usual profile and its approvals intact.
 
 The kit records the native trial and seals your selected output. Review the export before uploading. It can contain file paths, native session records, local instructions and tool outputs. The public contribution flow stages the reviewed files on the contributor’s GitHub fork, opens a small manifest PR and retains accepted artifacts in project releases. The run receipt identifies what the project accepted. Anatomical accuracy and visual quality require their own evaluation.
 
@@ -28,4 +30,4 @@ The artwork is `accepted-starter/artwork/sculpture.svg`. The scorecard is `accep
 
 ## Source and licensing
 
-The task definitions, seeds, generated onboarding files and contribution validator come from the [dev.5 kit release](https://github.com/philipbankier/agent-contribution-kit/releases/tag/v0.1.0-dev.5), source commit `0b742d6ce4595fb52159807a68b4a122e8f9739e`. The [toolchain pin](.github/contribute/toolchain.json) gives the exact ZIP digest. This repository’s benchmark definitions, project documentation and workflow code are distributed under the [MIT license](LICENSE). Contributed files and external assets retain their respective licenses. Submit only material you have permission to distribute and include applicable notices.
+The task definitions, seeds, generated onboarding files and contribution validator come from the [dev.6 kit release](https://github.com/philipbankier/agent-contribution-kit/releases/tag/v0.1.0-dev.6), source commit `5fa6772f878921b38d1d1d13f05a579013519041`. The [toolchain pin](.github/contribute/toolchain.json) gives the exact ZIP digest. This repository’s benchmark definitions, project documentation and workflow code are distributed under the [MIT license](LICENSE). Contributed files and external assets retain their respective licenses. Submit only material you have permission to distribute and include applicable notices.

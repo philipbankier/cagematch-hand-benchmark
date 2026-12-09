@@ -1,7 +1,7 @@
 {
   "description": "Build and measure an articulated anatomical hand in Blender. Try the short desktop SVG task to learn the contribution workflow.",
   "id": "hand-benchmark",
-  "kit_version": "0.1.0-dev.5",
+  "kit_version": "0.1.0-dev.6",
   "limits": {
     "archive_entries": 100000,
     "artifact_count": 128,
