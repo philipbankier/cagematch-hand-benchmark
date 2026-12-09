@@ -1,0 +1,321 @@
+{
+  "artifacts": [
+    {
+      "id": "segment-1-segment-1-source-1",
+      "media_type": "application/octet-stream",
+      "name": "segment-1-segment-1-source-1.bin",
+      "parts": [
+        {
+          "asset_id": 856907401,
+          "index": 0,
+          "release_id": 475712128,
+          "repository_id": 1488984844,
+          "sha256": "2b6d84f99b21c2ca2d0a7ce38089b1f79c28727074801192cab0803a71cdc791",
+          "size_bytes": 15623
+        }
+      ],
+      "role": "native-evidence",
+      "schema_version": 1,
+      "sha256": "2b6d84f99b21c2ca2d0a7ce38089b1f79c28727074801192cab0803a71cdc791",
+      "size_bytes": 15623
+    },
+    {
+      "id": "segment-1-segment-1-source-2",
+      "media_type": "application/octet-stream",
+      "name": "segment-1-segment-1-source-2.bin",
+      "parts": [
+        {
+          "asset_id": 856907450,
+          "index": 0,
+          "release_id": 475712128,
+          "repository_id": 1488984844,
+          "sha256": "c08895ea26776c97849f176332ed265fa411e903af27ddb096212434db4f5098",
+          "size_bytes": 124
+        }
+      ],
+      "role": "native-evidence",
+      "schema_version": 1,
+      "sha256": "c08895ea26776c97849f176332ed265fa411e903af27ddb096212434db4f5098",
+      "size_bytes": 124
+    },
+    {
+      "id": "segment-1-segment-1-source-3",
+      "media_type": "application/octet-stream",
+      "name": "segment-1-segment-1-source-3.bin",
+      "parts": [
+        {
+          "asset_id": 856907514,
+          "index": 0,
+          "release_id": 475712128,
+          "repository_id": 1488984844,
+          "sha256": "f366644324a37d367834d8c26a9709436fc091582dc09d650a74ff7c47c3a369",
+          "size_bytes": 6249
+        }
+      ],
+      "role": "native-evidence",
+      "schema_version": 1,
+      "sha256": "f366644324a37d367834d8c26a9709436fc091582dc09d650a74ff7c47c3a369",
+      "size_bytes": 6249
+    },
+    {
+      "id": "segment-1-segment-1-source-4",
+      "media_type": "application/octet-stream",
+      "name": "segment-1-segment-1-source-4.bin",
+      "parts": [
+        {
+          "asset_id": 856907586,
+          "index": 0,
+          "release_id": 475712128,
+          "repository_id": 1488984844,
+          "sha256": "e18f6aa4dd05cfa526506416e6c19438be370870cf50802474f3407c8ad5ce90",
+          "size_bytes": 46535
+        }
+      ],
+      "role": "native-evidence",
+      "schema_version": 1,
+      "sha256": "e18f6aa4dd05cfa526506416e6c19438be370870cf50802474f3407c8ad5ce90",
+      "size_bytes": 46535
+    },
+    {
+      "id": "artwork",
+      "media_type": "image/svg+xml",
+      "name": "sculpture.svg",
+      "parts": [
+        {
+          "asset_id": 856907685,
+          "index": 0,
+          "release_id": 475712128,
+          "repository_id": 1488984844,
+          "sha256": "2c109364846adeea7d8c2b22799aed74d63e2e9bc27a35ce10f9d6b8075353de",
+          "size_bytes": 3434
+        }
+      ],
+      "role": "artwork",
+      "schema_version": 1,
+      "sha256": "2c109364846adeea7d8c2b22799aed74d63e2e9bc27a35ce10f9d6b8075353de",
+      "size_bytes": 3434
+    },
+    {
+      "id": "scorecard",
+      "media_type": "text/markdown",
+      "name": "SCORECARD.md",
+      "parts": [
+        {
+          "asset_id": 856907740,
+          "index": 0,
+          "release_id": 475712128,
+          "repository_id": 1488984844,
+          "sha256": "c647014be7fcbbdd29676dbcfd2657c157f89bc6b11429b5c58c20081b71e703",
+          "size_bytes": 1629
+        }
+      ],
+      "role": "scorecard",
+      "schema_version": 1,
+      "sha256": "c647014be7fcbbdd29676dbcfd2657c157f89bc6b11429b5c58c20081b71e703",
+      "size_bytes": 1629
+    },
+    {
+      "id": "recorder",
+      "media_type": "application/x-ndjson",
+      "name": "recorder.ndjson",
+      "parts": [
+        {
+          "asset_id": 856907821,
+          "index": 0,
+          "release_id": 475712128,
+          "repository_id": 1488984844,
+          "sha256": "b03d39d5ba02aa1c0994a3bfa2f1b9df01fb96db193729d51bb95029f9150085",
+          "size_bytes": 13387
+        }
+      ],
+      "role": "recorder",
+      "schema_version": 1,
+      "sha256": "b03d39d5ba02aa1c0994a3bfa2f1b9df01fb96db193729d51bb95029f9150085",
+      "size_bytes": 13387
+    },
+    {
+      "id": "normalized",
+      "media_type": "application/json",
+      "name": "normalized.json",
+      "parts": [
+        {
+          "asset_id": 856907896,
+          "index": 0,
+          "release_id": 475712128,
+          "repository_id": 1488984844,
+          "sha256": "0cf01a75b6ac648d3fa70f47eec088a3c8546dcd52d56d857025104d5730cf9d",
+          "size_bytes": 58905
+        }
+      ],
+      "role": "normalized-evidence",
+      "schema_version": 1,
+      "sha256": "0cf01a75b6ac648d3fa70f47eec088a3c8546dcd52d56d857025104d5730cf9d",
+      "size_bytes": 58905
+    },
+    {
+      "id": "redactions",
+      "media_type": "application/json",
+      "name": "redactions.json",
+      "parts": [
+        {
+          "asset_id": 856907946,
+          "index": 0,
+          "release_id": 475712128,
+          "repository_id": 1488984844,
+          "sha256": "88ca3ac9e99eac856c7667169818feb11661bb7a3e78cd1c02ce5e079099ff35",
+          "size_bytes": 22109
+        }
+      ],
+      "role": "redaction-manifest",
+      "schema_version": 1,
+      "sha256": "88ca3ac9e99eac856c7667169818feb11661bb7a3e78cd1c02ce5e079099ff35",
+      "size_bytes": 22109
+    }
+  ],
+  "authentication": {
+    "account_mode": "subscription",
+    "client": "codex",
+    "evidence": null,
+    "included_plan_declared": true,
+    "provider": "openai",
+    "source": "declared"
+  },
+  "condition_id": "desktop-no-hardware-v1",
+  "configuration": {
+    "observed": {
+      "effort": {
+        "evidence": {
+          "artifact_sha256": "e18f6aa4dd05cfa526506416e6c19438be370870cf50802474f3407c8ad5ce90",
+          "json_pointer": "/payload/effort",
+          "record_ordinal": 9
+        },
+        "source": "native",
+        "value": "low"
+      },
+      "model": {
+        "evidence": {
+          "artifact_sha256": "f366644324a37d367834d8c26a9709436fc091582dc09d650a74ff7c47c3a369",
+          "json_pointer": "/payload/model",
+          "record_ordinal": 0
+        },
+        "source": "native",
+        "value": "gpt-6.1-sol"
+      }
+    },
+    "requested": {
+      "effort": "low",
+      "model": "gpt-6.1-sol"
+    }
+  },
+  "contributor": "philip-bankiers-helper",
+  "evidence": {
+    "interventions": null,
+    "native_streams": [
+      "segment-1-segment-1-source-1",
+      "segment-1-segment-1-source-2",
+      "segment-1-segment-1-source-3"
+    ],
+    "normalized": "normalized",
+    "recorder": "recorder",
+    "redaction_manifest": "redactions",
+    "transcripts": [
+      {
+        "artifact_id": "segment-1-segment-1-source-4",
+        "session_id": "01a25992-747d-7280-8ed6-420a352fba7e"
+      }
+    ]
+  },
+  "execution_declaration": {
+    "continuation_policy": "same_session",
+    "limit": {
+      "kind": "elapsed_wall_time",
+      "seconds": 180
+    },
+    "model_switch_policy": "forbidden",
+    "schema_version": 1,
+    "sealed_at": "2026-12-09T06:50:26.876Z",
+    "selected_configuration": {
+      "effort": "low",
+      "model": "gpt-6.1-sol"
+    },
+    "task_definition_sha256": "6440e815b2c9e625c733c79281f47b18da05468ca57d1ce780c89194848a504a"
+  },
+  "execution_declaration_sha256": "e2abdc1b726e8f003d40c529bd235e3599d6c73efe256895e946eef9cf3515fb",
+  "harness": {
+    "adapter_version": "1.3.0",
+    "capabilities": [
+      {
+        "assurance": "evidenced",
+        "available": true,
+        "id": "native-evidence"
+      },
+      {
+        "assurance": "evidenced",
+        "available": true,
+        "id": "native-stream"
+      },
+      {
+        "assurance": "evidenced",
+        "available": true,
+        "id": "native-transcripts"
+      },
+      {
+        "assurance": "evidenced",
+        "available": true,
+        "id": "subagents"
+      },
+      {
+        "assurance": "enforced",
+        "available": true,
+        "id": "fresh-session"
+      },
+      {
+        "assurance": "enforced",
+        "available": true,
+        "id": "exact-session-resume"
+      },
+      {
+        "assurance": "evidenced",
+        "available": true,
+        "id": "runtime-effort-observation"
+      }
+    ],
+    "client": "codex",
+    "client_version": "0.164.0",
+    "surface": "cli"
+  },
+  "inputs": [],
+  "outcome": {
+    "missing_deliverables": [],
+    "observed_violations": [],
+    "status": "produced",
+    "terminal_reason": "completed"
+  },
+  "project_id": "hand-benchmark",
+  "rebuild": null,
+  "run_id": "c0cacee9-d74e-4694-9112-f54c4a3d21e7",
+  "schema_version": 1,
+  "seed_sha256": "e2be291c837c6acb13896d84b4eb1c159bf7e25cc51e5b85825ab70f03793225",
+  "segments": [
+    {
+      "ended_at": "2026-12-09T06:53:02.397Z",
+      "id": "segment-1",
+      "launch_configuration_sha256": "e2abdc1b726e8f003d40c529bd235e3599d6c73efe256895e946eef9cf3515fb",
+      "native_session_id": "01a25992-747d-7280-8ed6-420a352fba7e",
+      "parent_session_id": null,
+      "recorder_seq_end": 22,
+      "recorder_seq_start": 0,
+      "started_at": "2026-12-09T06:51:39.873Z",
+      "termination_reason": "completed"
+    }
+  ],
+  "started_at": "2026-12-09T06:51:39.873Z",
+  "task_definition_sha256": "6440e815b2c9e625c733c79281f47b18da05468ca57d1ce780c89194848a504a",
+  "task_id": "impossible-sculpture",
+  "task_revision": "desktop-v2",
+  "workspace": {
+    "details": "Installed preparation pinned-files-v1 produced a new workspace; its 4-file inventory was checked before first inference (c6da1b8fba8f42f34ecac39f559c8940dcd1f9d722b6bf0cba3aefed9f437f1d). This is local consistency evidence, not proof of isolation from all host files or harness context.",
+    "excluded_prior_work": true,
+    "fresh_start_method": "new_directory"
+  }
+}
