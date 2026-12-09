@@ -24,14 +24,22 @@ jobs:
 
           expected_pin = {
               "repository": "philipbankier/agent-contribution-kit",
-              "tag": "v0.1.0-dev.6",
-              "asset": "agent-contribution-kit-0.1.0-dev.6.zip",
-              "sha256": "38edca8f090d868f6984347fdbc28fb26a1a0b8a9613ead3585adb625a76ea46"
+              "tag": "v0.1.0-dev.7",
+              "asset": "agent-contribution-kit-0.1.0-dev.7.zip",
+              "sha256": "f6a453459886e74be7e7310c22693c5475c2575da2d40ed51ce4c82bf4a76120"
           }
           tasks = {
+              "tasks/cagematch-hand/original-seed-v2": [
+                  "b819c339edae3118cc9056b7986041b9796489395a16fe4e5d6472f8ad6ce3e9",
+                  "999f4e7b8af9b9d2ef1a027813f4d0e747ebf707e2227d190808d91c578e83b8"
+              ],
               "tasks/cagematch-hand/original-seed-v1": [
                   "680670df56903af8a095524ac4a5cdcc3e591e60d92a170ae8c965837554219c",
                   "999f4e7b8af9b9d2ef1a027813f4d0e747ebf707e2227d190808d91c578e83b8"
+              ],
+              "tasks/cagematch-hand/video-required-v2": [
+                  "3d04d361e22db07828a64290afbcacef848923d8bb2010071a01c1b3d7f673a6",
+                  "41df12bb27a71cdc7f8018b6d920dbe4a690b5bce3fada6d9ce3aa9837cbeb6a"
               ],
               "tasks/cagematch-hand/video-required-v1": [
                   "43ccad8a5d0e5309d352fce3eadc2fd34d07f5adc9ec28489edf7eeee82bf182",
@@ -48,6 +56,10 @@ jobs:
           pin = json.loads(Path('.github/contribute/toolchain.json').read_text())
           if pin != expected_pin or project['kit_version'] != pin['tag'][1:]:
               raise SystemExit('Kit version or release digest changed.')
+          join_lines = Path('JOIN.md').read_text().splitlines()
+          archive = f"https://github.com/{pin['repository']}/releases/download/{pin['tag']}/{pin['asset']}"
+          if archive not in join_lines or f"SHA-256: {pin['sha256']}" not in join_lines:
+              raise SystemExit('JOIN.md must identify the validator’s release archive and digest.')
           paths = [directory + '/task.json' for directory in tasks]
           if sorted(paths) != sorted(project['tasks']) or project['repository'] != policy['repository']:
               raise SystemExit('Project membership or policy destination mismatch.')
@@ -58,5 +70,5 @@ jobs:
                   raise SystemExit('Task or seed digest mismatch in ' + directory)
               if json.loads(task)['seed']['sha256'] != seed_hash:
                   raise SystemExit('Task points to another seed in ' + directory)
-          print('Verified all three task definitions, seeds and the dev.6 release pin.')
+          print(f"Verified {len(tasks)} task definitions, their seeds and the {pin['tag']} release pin.")
           PYTHON
