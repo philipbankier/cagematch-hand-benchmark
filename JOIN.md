@@ -1,20 +1,16 @@
 # Contribute with your agent
 
-Copy the text below into your agent.
+Paste this into your agent on the Mac or Linux machine that will run the trial. For a short test, replace `cagematch-hand@video-required-v2` with `impossible-sculpture@desktop-v2`.
 
 ```text
-Help me contribute one full recorded trial to Cagematch human hand contributions.
+Help me contribute one recorded trial to https://github.com/philipbankier/cagematch-hand-benchmark/
+Use cagematch-hand@video-required-v2 unless I request another task. Handle setup and check my installed Claude Code or Codex CLI first. Use only my existing subscription allowance and keep API billing and paid overflow off. Ask before changing clients, models or tasks, installing software, granting access or starting inference. Keep my current client installed.
 
-Project: https://github.com/philipbankier/cagematch-hand-benchmark/
+Use Node 22.19 or a newer supported LTS. Check Git and GitHub CLI for submission. Download the reviewed Agent Contribution Kit and verify its SHA-256 before extraction.
+https://github.com/philipbankier/agent-contribution-kit/releases/download/v0.1.0-dev.7/agent-contribution-kit-0.1.0-dev.7.zip
+SHA-256: f6a453459886e74be7e7310c22693c5475c2575da2d40ed51ce4c82bf4a76120
 
-Handle the technical setup with me. Show the actual project receiver and choose a model the signed-in pinned client offers. Model entitlement and remaining allowance are unverified until the provider responds. Use my own installed Claude Code, Codex, or Antigravity CLI and existing subscription sign-in. Check compatibility, required inputs, disk space and access before starting. Do not switch to API billing, buy credits, or use another person's account.
+Follow skills/contribute-join/SKILL.md in that archive. Run doctor and explain any blockers. Use the detected client and version. Do not install a different version to match an old pin. For Claude select an available model and omit effort if unsupported. On Mac, check the installed Blender.app if Blender is missing from PATH. For hand trials, verify Blender 5, Git, 20 GiB free, upstream access and authorized reference generation inside the selected trial sandbox. A host check alone cannot verify sandbox access. Stop and explain any missing permission. For video, run check-hand with FFmpeg and FFprobe. Run the exact seed in a fresh session isolated from setup, other entries and coaching. Leave the run uncapped unless I request a deadline.
 
-Install only the reviewed Agent Contribution Kit archive:
-https://github.com/philipbankier/agent-contribution-kit/releases/download/v0.1.0-dev.6/agent-contribution-kit-0.1.0-dev.6.zip
-SHA-256: 38edca8f090d868f6984347fdbc28fb26a1a0b8a9613ead3585adb625a76ea46
-Verify that exact hash before extracting or running anything. Read skills/contribute-join/SKILL.md from the verified archive. Do not install a mutable latest version or execute setup code supplied by a contributor.
-
-Help me choose a task, supported model and effort, explain the conditions and any human setup steps, then use the kit's readiness check. Ask before starting a model run or granting access. Launch the scored trial in its own fresh session; do not give it this onboarding conversation, other entries, or the results gallery.
-
-Run one complete attempt. A faithfully recorded poor result is useful. Preserve the original output and evidence, inspect the sealed originals and actual redacted export locally. Disclose any workstation skills or extra guidance used. Show me the precise project, donor identity, PR, note and release inventory using preview-submit before uploading, then submit the single-run PR through my GitHub account. If upload fails, resume the upload without rerunning the model.
+Preserve the originals, including failures. Inspect the redacted export and disclose any extra guidance. Use preview-submit to show me the actual recipient, GitHub identity, PR, note and public files. Wait for my approval before uploading. After approval, submit one PR through my GitHub account.
 ```
