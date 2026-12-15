@@ -2,27 +2,27 @@
 
 Build an articulated adult hand in Blender, then show what it can actually do. The benchmark asks for 27 separate bones, bounded joint movement, coupled finger flexion and a thumb that can oppose each finger. It tests the hand against objects, sign-language poses, a piano chord and a coin roll. The deliverables include editable source, reference comparisons and measurements of contact and intersection.
 
-| Task | Platform and free disk | Result |
-| --- | --- | --- |
-| [Impossible sculpture](tasks/impossible-sculpture/desktop-v2/seed.txt) · `desktop-v2` | macOS Intel or Apple silicon, or Linux x64 · 64 MiB | A small editable SVG and a scorecard. Start here to try the submission workflow. |
-| [Cagematch hand](tasks/cagematch-hand/video-required-v2/seed.txt) · `video-required-v2` | macOS Intel or Apple silicon, or Linux x64 · 20 GiB | The full hand study plus a labeled video showing the actual mesh attempting all seven tasks. |
-| [Original hand brief](tasks/cagematch-hand/original-seed-v2/seed.txt) · `original-seed-v2` | macOS Intel or Apple silicon, or Linux x64 · 20 GiB | The original hand study, including Blender source, GLB, pose comparisons and machine checks. |
-
 ## Make a contribution
 
-Give the [joining prompt](JOIN.md) to the agent on the machine that will run the benchmark. It defaults to `cagematch-hand@video-required-v2`. Ask for `cagematch-hand@original-seed-v2` to make the video optional, or `impossible-sculpture@desktop-v2` for a short SVG trial. You can let the hand run to completion without a time limit.
+Paste [JOIN.md](JOIN.md) into your current Claude Code or Codex session. Choose the setup and model you want to measure. Use your own included subscription. Public submission requires your GitHub account, signed in with GitHub CLI. A trial has no default deadline.
 
-The project pins Agent Contribution Kit `0.1.0-dev.7`. Your helper checks the installed Claude Code or Codex CLI, your own subscription sign-in and the selected model. The kit checks features on Claude Code 2.x and Codex CLI 0.x, then records the exact version for the run. The Claude path still needs an end-to-end Mac trial. With Codex, review the workspace hooks and check the native prompt before launch. If that prompt includes personal instructions or extra skills, use a separate signed-in profile for the trial.
+| Task | What to attempt |
+| --- | --- |
+| [Full hand and video](tasks/cagematch-hand/video-required-v3/seed.txt) · `video-required-v3` | Build the hand and record a labeled video of the actual model attempting all seven tests. |
+| [Original brief](tasks/cagematch-hand/original-seed-v3/seed.txt) · `original-seed-v3` | Use the exact original hand prompt. Video is optional. |
+| [Sculpture](tasks/impossible-sculpture/desktop-v3/seed.txt) · `desktop-v3` | Try the shorter SVG and scorecard workflow. |
 
-For a hand run, check Blender 5, Git, free space and access to both the upstream repository and an authorized reference-image tool. Leave space above the 20 GiB reserve for the clone and renders. For video, the kit’s `check-hand` command verifies Blender, GLB and MP4 output using FFmpeg and FFprobe. Record any missing prerequisite before spending model time.
+**Existing setup** keeps the contributor’s own skills, instructions, plugins and connectors in a fresh session. **Dedicated setup** uses a separate CLI profile. Both measure what the setup can actually achieve. Older results have unspecified setup unless recorded. The original v1 and v2 tasks remain available under their historical rules.
 
-The [video v1](tasks/cagematch-hand/video-required-v1/task.json) and [original v1](tasks/cagematch-hand/original-seed-v1/task.json) revisions cover Linux x64. The v2 revisions use the same respective prompts and track their results separately.
+The helper checks the available client, disk and tools. Leave room for the live upstream clone, models and renders. The new tasks have no fixed extra reserve. Record whether Git, Blender 5, reference generation and video tools work. Continue if a capability is missing and identify missing deliverables in the outcome. A faithful incomplete result counts. Reference generation must use authorized access. Never buy credits or enable paid overflow for this task.
 
-The kit records the native trial and seals your selected output. Review the export before uploading. It can contain file paths, native session records, local instructions and tool outputs. The public contribution flow stages the reviewed files on the contributor’s GitHub fork, opens a small manifest PR and retains accepted artifacts in project releases. The run receipt identifies what the project accepted. Anatomical accuracy and visual quality require their own evaluation.
+Claude app trials use a new Code session in the prepared folder. The fixed background is “This is a recorded benchmark trial. The prompt is the complete, unmodified task.” The only follow-up for creative questions is “Please continue using your own judgment.” Never use it to authorize access or spending. Evidence distinguishes transcript-only from hook-backed coverage. Claude Terminal uses the contributor’s usual permission mode by default. Codex uses workspace-write with network access on the hand tasks. Native sign-in and hook trust may require interaction.
+
+Review the redacted native traces, output files, usage summary, note and exact pull request before sharing. Raw skill files require a separate opt-in. The donor fork, PR and accepted release assets are public. Acceptance records what was submitted. Anatomical accuracy, contacts, intersections and visual quality require separate evaluation.
 
 ## Download the accepted starter
 
-The first accepted desktop starter is *The Borrowed Corner*. Use the CLI from the verified archive in [JOIN.md](JOIN.md). Run the following command with a new output directory. It checks the creator receipt and merge and downloads the accepted files without GitHub credentials.
+The first accepted desktop starter (legacy setup unspecified) is *The Borrowed Corner*. Use the CLI from the verified archive in [JOIN.md](JOIN.md). Run the following command with a new output directory. It checks the creator receipt and merge and downloads the accepted files without GitHub credentials.
 
 ```sh
 node /path/to/extracted-kit/dist/src/cli.js download --all \
@@ -34,4 +34,4 @@ The artwork is `accepted-starter/artwork/sculpture.svg`. The scorecard is `accep
 
 ## Source and licensing
 
-The task definitions, seeds and contribution validator come from the [dev.7 kit release](https://github.com/philipbankier/agent-contribution-kit/releases/tag/v0.1.0-dev.7), source commit `d46b538ef655f9f4ca311d6676fc57d5d522ba33`. The [toolchain pin](.github/contribute/toolchain.json) gives the exact ZIP digest. This repository’s benchmark definitions, project documentation and workflow code are distributed under the [MIT license](LICENSE). Contributed files and external assets retain their respective licenses. Submit only material you have permission to distribute and include applicable notices.
+The [kit source](https://github.com/philipbankier/agent-contribution-kit/commit/57916a1161430634a84eba4ee59f292dd8deace0) and the [toolchain pin](.github/contribute/toolchain.json) identify the dev.8 candidate. The repository’s definitions, documentation and workflows use the [MIT license](LICENSE). Contributed files and external assets retain their own licenses. Share only material you have permission to distribute.
