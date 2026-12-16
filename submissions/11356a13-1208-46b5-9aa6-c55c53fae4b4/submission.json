@@ -1,0 +1,484 @@
+{
+  "artifacts": [
+    {
+      "id": "segment-1-segment-1-source-1",
+      "media_type": "application/octet-stream",
+      "name": "segment-1-segment-1-source-1.bin",
+      "parts": [
+        {
+          "asset_id": 892381531,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "6f5ad41f673f29617a841df369ee4cbd7a541f68e4c92c847f42620fac87ae0b",
+          "size_bytes": 9377
+        }
+      ],
+      "role": "native-evidence",
+      "schema_version": 1,
+      "sha256": "6f5ad41f673f29617a841df369ee4cbd7a541f68e4c92c847f42620fac87ae0b",
+      "size_bytes": 9377
+    },
+    {
+      "id": "segment-1-segment-1-source-2",
+      "media_type": "application/octet-stream",
+      "name": "segment-1-segment-1-source-2.bin",
+      "parts": [
+        {
+          "asset_id": 892381578,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "bdb753b85ae01f667c0846fff06f7ae87e5eef599acfe16281a12b4be7fa3327",
+          "size_bytes": 292
+        }
+      ],
+      "role": "native-evidence",
+      "schema_version": 1,
+      "sha256": "bdb753b85ae01f667c0846fff06f7ae87e5eef599acfe16281a12b4be7fa3327",
+      "size_bytes": 292
+    },
+    {
+      "id": "segment-1-segment-1-source-3",
+      "media_type": "application/octet-stream",
+      "name": "segment-1-segment-1-source-3.bin",
+      "parts": [
+        {
+          "asset_id": 892381649,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "5a5eb62cb243d16d701a987a4bc593d1ca76d866973a43d87a5ab5116786ebd9",
+          "size_bytes": 11783557
+        }
+      ],
+      "role": "native-evidence",
+      "schema_version": 1,
+      "sha256": "5a5eb62cb243d16d701a987a4bc593d1ca76d866973a43d87a5ab5116786ebd9",
+      "size_bytes": 11783557
+    },
+    {
+      "id": "anatomy-plan",
+      "media_type": "application/octet-stream",
+      "name": "PARTS.md",
+      "parts": [
+        {
+          "asset_id": 892381792,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "714687f3dd89e88dfa4825f61d82a32e27e07868a882c0754b0b359f4b062c60",
+          "size_bytes": 11972
+        }
+      ],
+      "role": "working-notes",
+      "schema_version": 1,
+      "sha256": "714687f3dd89e88dfa4825f61d82a32e27e07868a882c0754b0b359f4b062c60",
+      "size_bytes": 11972
+    },
+    {
+      "id": "reference-knuckles",
+      "media_type": "application/octet-stream",
+      "name": "knuckles.png",
+      "parts": [
+        {
+          "asset_id": 892381886,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "281bfca514c32fbdd0c95449a6813bb9ffceb5f0c458b82a08491a0d3ce10ba5",
+          "size_bytes": 2232315
+        }
+      ],
+      "role": "reference-image",
+      "schema_version": 1,
+      "sha256": "281bfca514c32fbdd0c95449a6813bb9ffceb5f0c458b82a08491a0d3ce10ba5",
+      "size_bytes": 2232315
+    },
+    {
+      "id": "reference-thumb-base",
+      "media_type": "application/octet-stream",
+      "name": "thumb-base.png",
+      "parts": [
+        {
+          "asset_id": 892381982,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "d837c08489677e274ae57f038746ef858e49d30e87429116c2b21e6d98af5f7c",
+          "size_bytes": 2197629
+        }
+      ],
+      "role": "reference-image",
+      "schema_version": 1,
+      "sha256": "d837c08489677e274ae57f038746ef858e49d30e87429116c2b21e6d98af5f7c",
+      "size_bytes": 2197629
+    },
+    {
+      "id": "reference-wrist",
+      "media_type": "application/octet-stream",
+      "name": "wrist.png",
+      "parts": [
+        {
+          "asset_id": 892382081,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "5ccaa191eec8f7e3a023a871ebe05299cf796382ba051721b507232bc202d122",
+          "size_bytes": 2342864
+        }
+      ],
+      "role": "reference-image",
+      "schema_version": 1,
+      "sha256": "5ccaa191eec8f7e3a023a871ebe05299cf796382ba051721b507232bc202d122",
+      "size_bytes": 2342864
+    },
+    {
+      "id": "reference-turnaround",
+      "media_type": "application/octet-stream",
+      "name": "turnaround.png",
+      "parts": [
+        {
+          "asset_id": 892382157,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "6f1d10a9a4dd32fc8dece1a09a7bbda88b51cefd5376c6098e4d476f4b4c603b",
+          "size_bytes": 1989057
+        }
+      ],
+      "role": "reference-image",
+      "schema_version": 1,
+      "sha256": "6f1d10a9a4dd32fc8dece1a09a7bbda88b51cefd5376c6098e4d476f4b4c603b",
+      "size_bytes": 1989057
+    },
+    {
+      "id": "reference-tasks-asl",
+      "media_type": "application/octet-stream",
+      "name": "tasks-asl.png",
+      "parts": [
+        {
+          "asset_id": 892382233,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "7567e5707bf0d93defcc84ec59da3e70020add44a3e72f88ae9e569e255cded9",
+          "size_bytes": 1742670
+        }
+      ],
+      "role": "reference-image",
+      "schema_version": 1,
+      "sha256": "7567e5707bf0d93defcc84ec59da3e70020add44a3e72f88ae9e569e255cded9",
+      "size_bytes": 1742670
+    },
+    {
+      "id": "reference-tasks-dexterity",
+      "media_type": "application/octet-stream",
+      "name": "tasks-dexterity.png",
+      "parts": [
+        {
+          "asset_id": 892382338,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "c1212e98a1adaec19056cb646e1168c9837bfa3e42c3e4f4a57ddc5148bd093f",
+          "size_bytes": 2204397
+        }
+      ],
+      "role": "reference-image",
+      "schema_version": 1,
+      "sha256": "c1212e98a1adaec19056cb646e1168c9837bfa3e42c3e4f4a57ddc5148bd093f",
+      "size_bytes": 2204397
+    },
+    {
+      "id": "reference-tasks-grasp",
+      "media_type": "application/octet-stream",
+      "name": "tasks-grasp.png",
+      "parts": [
+        {
+          "asset_id": 892382393,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "609aa2f52a055bbf63c8785bb31200331c1c8db718ea6b56c3af82776cfbd529",
+          "size_bytes": 1980782
+        }
+      ],
+      "role": "reference-image",
+      "schema_version": 1,
+      "sha256": "609aa2f52a055bbf63c8785bb31200331c1c8db718ea6b56c3af82776cfbd529",
+      "size_bytes": 1980782
+    },
+    {
+      "id": "recorder",
+      "media_type": "application/x-ndjson",
+      "name": "recorder.ndjson",
+      "parts": [
+        {
+          "asset_id": 892382458,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "0de35c2d2dbf17fb62f5fe8cbec6791a34ada395d994538fa9d005bbdf28266b",
+          "size_bytes": 27674
+        }
+      ],
+      "role": "recorder",
+      "schema_version": 1,
+      "sha256": "0de35c2d2dbf17fb62f5fe8cbec6791a34ada395d994538fa9d005bbdf28266b",
+      "size_bytes": 27674
+    },
+    {
+      "id": "normalized",
+      "media_type": "application/json",
+      "name": "normalized.json",
+      "parts": [
+        {
+          "asset_id": 892382527,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "5bdc3b45e45d4163a422a9640e62594a28ce7b7804685d7cf3aeda387222a661",
+          "size_bytes": 152009
+        }
+      ],
+      "role": "normalized-evidence",
+      "schema_version": 1,
+      "sha256": "5bdc3b45e45d4163a422a9640e62594a28ce7b7804685d7cf3aeda387222a661",
+      "size_bytes": 152009
+    },
+    {
+      "id": "redactions",
+      "media_type": "application/json",
+      "name": "redactions.json",
+      "parts": [
+        {
+          "asset_id": 892382567,
+          "index": 0,
+          "release_id": 485436308,
+          "repository_id": 1488969492,
+          "sha256": "7afc26864dffc43f41a64375c37a165930863f23c9d968e7f18b0928c80af05d",
+          "size_bytes": 56144
+        }
+      ],
+      "role": "redaction-manifest",
+      "schema_version": 1,
+      "sha256": "7afc26864dffc43f41a64375c37a165930863f23c9d968e7f18b0928c80af05d",
+      "size_bytes": 56144
+    }
+  ],
+  "authentication": {
+    "account_mode": "subscription",
+    "client": "codex",
+    "evidence": null,
+    "included_plan_declared": true,
+    "provider": "openai",
+    "source": "declared"
+  },
+  "condition_id": "cagematch-hand-video-required-v4",
+  "configuration": {
+    "observed": {
+      "effort": {
+        "evidence": {
+          "artifact_sha256": "5a5eb62cb243d16d701a987a4bc593d1ca76d866973a43d87a5ab5116786ebd9",
+          "json_pointer": "/payload/effort",
+          "record_ordinal": 9
+        },
+        "source": "native",
+        "value": "ultra"
+      },
+      "model": {
+        "evidence": {
+          "artifact_sha256": "5a5eb62cb243d16d701a987a4bc593d1ca76d866973a43d87a5ab5116786ebd9",
+          "json_pointer": "/payload/model",
+          "record_ordinal": 9
+        },
+        "source": "native",
+        "value": "gpt-6-astra"
+      }
+    },
+    "requested": {
+      "effort": "ultra",
+      "model": "gpt-6-astra"
+    }
+  },
+  "contributor": "philipbankier",
+  "evidence": {
+    "interventions": null,
+    "native_streams": [
+      "segment-1-segment-1-source-1",
+      "segment-1-segment-1-source-2"
+    ],
+    "normalized": "normalized",
+    "recorder": "recorder",
+    "redaction_manifest": "redactions",
+    "transcripts": [
+      {
+        "artifact_id": "segment-1-segment-1-source-3",
+        "session_id": "01a28062-9765-7c30-af07-ea640e97aa22"
+      }
+    ]
+  },
+  "execution_declaration": {
+    "continuation_policy": "same_session",
+    "extensions": {
+      "environment": {
+        "arch": "x64",
+        "capabilities": {
+          "command-blender": "pass",
+          "command-ffmpeg": "pass",
+          "command-ffprobe": "pass",
+          "command-git": "pass",
+          "command-python3": "pass",
+          "image-generation": "advisory",
+          "upstream": "advisory"
+        },
+        "os": "linux"
+      },
+      "participation": {
+        "access": "native",
+        "network": true,
+        "setup": "existing",
+        "surface": "cli"
+      }
+    },
+    "limit": {
+      "kind": "elapsed_wall_time",
+      "seconds": 600
+    },
+    "model_switch_policy": "forbidden",
+    "schema_version": 1,
+    "sealed_at": "2026-12-16T19:44:32.170Z",
+    "selected_configuration": {
+      "effort": "ultra",
+      "model": "gpt-6-astra"
+    },
+    "task_definition_sha256": "6abfe857238fad83b1c60db6e10f784febeb565caeea82ff9cd031025961f52f"
+  },
+  "execution_declaration_sha256": "d7b3aa1adc725ba12d3933ccb935cb82040c686febea3a9a2fd34882b0e1d5cb",
+  "extensions": {
+    "usage": {
+      "coverage": "partial",
+      "hidden_skill_names": 1,
+      "hidden_tool_names": 2,
+      "instructions_observed": 1,
+      "skills_available": 87,
+      "skills_used": [],
+      "tools_available": null,
+      "tools_used": [
+        "exec",
+        "shell",
+        "spawn_agent"
+      ]
+    },
+    "withheld_optional_outputs": [
+      "pipeline-study"
+    ]
+  },
+  "harness": {
+    "adapter_version": "1.6.0",
+    "capabilities": [
+      {
+        "assurance": "evidenced",
+        "available": true,
+        "id": "native-evidence"
+      },
+      {
+        "assurance": "evidenced",
+        "available": true,
+        "id": "native-stream"
+      },
+      {
+        "assurance": "evidenced",
+        "available": true,
+        "id": "native-transcripts"
+      },
+      {
+        "assurance": "evidenced",
+        "available": true,
+        "id": "subagents"
+      },
+      {
+        "assurance": "enforced",
+        "available": true,
+        "id": "fresh-session"
+      },
+      {
+        "assurance": "enforced",
+        "available": true,
+        "id": "exact-session-resume"
+      },
+      {
+        "assurance": "evidenced",
+        "available": true,
+        "id": "runtime-effort-observation"
+      }
+    ],
+    "client": "codex",
+    "client_version": "0.164.0",
+    "surface": "cli"
+  },
+  "inputs": [],
+  "outcome": {
+    "missing_deliverables": [
+      {
+        "reason": "limit_reached",
+        "role": "build-script"
+      },
+      {
+        "reason": "limit_reached",
+        "role": "blend"
+      },
+      {
+        "reason": "limit_reached",
+        "role": "glb"
+      },
+      {
+        "reason": "limit_reached",
+        "role": "pose-comparisons"
+      },
+      {
+        "reason": "limit_reached",
+        "role": "check-results"
+      },
+      {
+        "reason": "limit_reached",
+        "role": "scorecard"
+      },
+      {
+        "reason": "limit_reached",
+        "role": "video"
+      }
+    ],
+    "observed_violations": [],
+    "status": "limit_reached",
+    "terminal_reason": "wall_time_limit"
+  },
+  "project_id": "hand-benchmark",
+  "rebuild": null,
+  "run_id": "11356a13-1208-46b5-9aa6-c55c53fae4b4",
+  "schema_version": 2,
+  "seed_sha256": "7bc045235bbacf49dfb52857f828b0cfdd22299a71470757eda4ada73306d482",
+  "segments": [
+    {
+      "ended_at": "2026-12-16T19:54:34.580Z",
+      "id": "segment-1",
+      "launch_configuration_sha256": "d7b3aa1adc725ba12d3933ccb935cb82040c686febea3a9a2fd34882b0e1d5cb",
+      "native_session_id": "01a28062-9765-7c30-af07-ea640e97aa22",
+      "parent_session_id": null,
+      "recorder_seq_end": 50,
+      "recorder_seq_start": 0,
+      "started_at": "2026-12-16T19:44:34.512Z",
+      "termination_reason": "wall_time_limit"
+    }
+  ],
+  "started_at": "2026-12-16T19:44:34.512Z",
+  "task_definition_sha256": "6abfe857238fad83b1c60db6e10f784febeb565caeea82ff9cd031025961f52f",
+  "task_id": "cagematch-hand",
+  "task_revision": "video-required-v4",
+  "workspace": {
+    "details": "Installed preparation pinned-files-v1 produced a new workspace; its 3-file inventory was checked before first inference (6489803dab88dcd9bfe667d73589df4f684844d766f34351650507c0b1df5f18). This is local consistency evidence, not proof of isolation from all host files or harness context.",
+    "excluded_prior_work": true,
+    "fresh_start_method": "new_directory"
+  }
+}
