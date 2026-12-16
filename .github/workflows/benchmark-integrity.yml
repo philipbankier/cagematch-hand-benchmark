@@ -24,11 +24,23 @@ jobs:
 
           expected_pin = {
               "repository": "philipbankier/agent-contribution-kit",
-              "tag": "v0.1.0-dev.8",
-              "asset": "agent-contribution-kit-0.1.0-dev.8.zip",
-              "sha256": "3f9838888a25f5ed5a934490834f76a0da068240a99d782d3654a6d62c50d251"
+              "tag": "v0.1.0-dev.9",
+              "asset": "agent-contribution-kit-0.1.0-dev.9.zip",
+              "sha256": "52c574aa335ff4e1af668c07893a1d2fd2a111227c1956ddc6a9f311bfb47f3c"
           }
           tasks = {
+              "tasks/impossible-sculpture/desktop-v4": [
+                  "524ba52296ab3cf99d42125fe1799272c3f87fb42e746732fff2544b3c317999",
+                  "e2be291c837c6acb13896d84b4eb1c159bf7e25cc51e5b85825ab70f03793225"
+              ],
+              "tasks/cagematch-hand/video-required-v4": [
+                  "20584b9eef952c5f232534ee4814cd881357cbe31a2b38496d09cd110309dc44",
+                  "7bc045235bbacf49dfb52857f828b0cfdd22299a71470757eda4ada73306d482"
+              ],
+              "tasks/cagematch-hand/original-seed-v4": [
+                  "f60d8097d725f4957b964a2fcca05c06241d64b3e7634f3440b626fde98c9dff",
+                  "999f4e7b8af9b9d2ef1a027813f4d0e747ebf707e2227d190808d91c578e83b8"
+              ],
               "tasks/cagematch-hand/video-required-v3": [
                   "6deaaaf6b7edfdf781126a84186eebe32345d7c730117b66258cfd96690bc81d",
                   "7bc045235bbacf49dfb52857f828b0cfdd22299a71470757eda4ada73306d482"
