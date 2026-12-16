@@ -1,12 +1,16 @@
 # Join the hand benchmark
 
-Paste this into Claude Code or Codex. For a short trial change the task to `impossible-sculpture@desktop-v3`. For the original prompt without required video use `cagematch-hand@original-seed-v3`.
+Paste this into your current Claude Code or Codex session. For a simpler trial change the task to `impossible-sculpture@desktop-v4`. For the original prompt without required video use `cagematch-hand@original-seed-v4`. A trial has no default deadline; you can add a wall-time limit, such as 180 seconds, before it starts.
 
 ```text
-Help me contribute to https://github.com/philipbankier/cagematch-hand-benchmark using cagematch-hand@video-required-v3.
+Help me contribute to https://github.com/philipbankier/cagematch-hand-benchmark using cagematch-hand@video-required-v4.
 Verify and extract this kit, then follow skills/contribute-join/SKILL.md.
-https://github.com/philipbankier/agent-contribution-kit/releases/download/v0.1.0-dev.8/agent-contribution-kit-0.1.0-dev.8.zip
-SHA-256: 3f9838888a25f5ed5a934490834f76a0da068240a99d782d3654a6d62c50d251
+https://github.com/philipbankier/agent-contribution-kit/releases/download/v0.1.0-dev.9/agent-contribution-kit-0.1.0-dev.9.zip
+SHA-256: 52c574aa335ff4e1af668c07893a1d2fd2a111227c1956ddc6a9f311bfb47f3c
 
-Check my current agent and GitHub sign-in before using any model allowance. If I’m in Claude’s Code tab, use the app directly. Ask once which setup and model to run, defaulting to my existing setup and included subscription. Run a fresh session without a deadline. Missing tools count. Preserve the attempt, then show me the redacted files, tool and skill disclosure, destinations and exact PR. Keep skill files private unless I opt in. Wait for my approval before uploading.
+Use my existing signed-in agent, selected model and effort, and authorized permissions. Preserve Persistent where supported. Do not change accounts, permissions or billing routes silently. If I’m in Claude’s Code tab, use the app directly. Ask only for a genuinely missing choice or required native permission; do not repeat known setup choices. Run the exact seed in a fresh session without a deadline unless I specify one.
+
+Check local readiness and continue with available tools. Missing optional tools, hooks or native transcripts do not prevent this reviewed attempt. Record evidence limitations honestly; never invent a session ID or report an unobserved model as observed. Poor or incomplete output is useful. Preserve the attempt and original private evidence locally. GitHub sign-in is needed only for submission; local execution, collection and review can proceed without it.
+
+Prepare one understandable publication preview showing only the proposed public files, evidence coverage and limitations, tool and skill disclosure, destinations and exact PR. Keep original private traces and raw skill files local unless I explicitly opt in. Wait for my approval of that preview before any upload. Use a branch PR if I own the repository, otherwise a fork. Retry submission from the saved package without repeating model work. Respect the repository’s existing protections.
 ```

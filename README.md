@@ -4,21 +4,23 @@ Build an articulated adult hand in Blender, then show what it can actually do. T
 
 ## Make a contribution
 
-Paste [JOIN.md](JOIN.md) into your current Claude Code or Codex session. Choose the setup and model you want to measure. Use your own included subscription. Public submission requires your GitHub account, signed in with GitHub CLI. A trial has no default deadline.
+Paste [JOIN.md](JOIN.md) into your current Claude Code or Codex session. The helper uses your existing account, selected model and effort, and authorized permissions. It asks only for missing choices or genuine native permissions. Complete an attempt, review one publication preview, then approve submission. GitHub sign-in is needed only to submit; local work and review can proceed without it.
 
 | Task | What to attempt |
 | --- | --- |
-| [Full hand and video](tasks/cagematch-hand/video-required-v3/seed.txt) · `video-required-v3` | Build the hand and record a labeled video of the actual model attempting all seven tests. |
-| [Original brief](tasks/cagematch-hand/original-seed-v3/seed.txt) · `original-seed-v3` | Use the exact original hand prompt. Video is optional. |
-| [Sculpture](tasks/impossible-sculpture/desktop-v3/seed.txt) · `desktop-v3` | Try the shorter SVG and scorecard workflow. |
+| [Full hand and video](tasks/cagematch-hand/video-required-v4/seed.txt) · `video-required-v4` | Build the hand and record a labeled video of the actual model attempting all seven tests. |
+| [Original brief](tasks/cagematch-hand/original-seed-v4/seed.txt) · `original-seed-v4` | Use the exact original hand prompt. Video is optional. |
+| [Sculpture](tasks/impossible-sculpture/desktop-v4/seed.txt) · `desktop-v4` | Try the shorter SVG and scorecard workflow. |
 
-**Existing setup** keeps the contributor’s own skills, instructions, plugins and connectors in a fresh session. **Dedicated setup** uses a separate CLI profile. Both measure what the setup can actually achieve. Older results have unspecified setup unless recorded. The original v1 and v2 tasks remain available under their historical rules.
+**Existing setup** keeps your own skills, instructions, plugins and connectors in a fresh session. A separate CLI profile is optional. Preserve the requested model and effort, including Persistent where supported; never silently switch accounts, permissions or billing routes. A trial has no default deadline. For a bounded first try, specify a limit such as 180 seconds before starting. Older results have unspecified setup unless recorded. The v1–v3 tasks remain available under their historical rules.
+
+The v4 tasks use **reviewed evidence**: an otherwise eligible attempt can be accepted with missing native traces and clearly labeled **Accepted · limited evidence**. Complete recording is optional; fabricated claims, contradictory identities, wrong hashes and explicit task violations still block acceptance. Evidence coverage is separate from the quality of the hand. Poor or incomplete benchmark output remains useful. Existing repository protections still apply.
 
 The helper checks the available client, disk and tools. Leave room for the live upstream clone, models and renders. The new tasks have no fixed extra reserve. Record whether Git, Blender 5, reference generation and video tools work. Continue if a capability is missing and identify missing deliverables in the outcome. A faithful incomplete result counts. Reference generation must use authorized access. Never buy credits or enable paid overflow for this task.
 
-Claude app trials use a new Code session in the prepared folder. The fixed background is “This is a recorded benchmark trial. The prompt is the complete, unmodified task.” The only follow-up for creative questions is “Please continue using your own judgment.” Never use it to authorize access or spending. Evidence distinguishes transcript-only from hook-backed coverage. Claude Terminal uses the contributor’s usual permission mode by default. Codex uses workspace-write with network access on the hand tasks. Native sign-in and hook trust may require interaction.
+Claude app trials use a new Code session in the prepared folder. The fixed background is “This is a recorded benchmark trial. The prompt is the complete, unmodified task.” The only follow-up for creative questions is “Please continue using your own judgment.” Never use it to authorize access or spending. Both clients keep your existing authorized permission mode. Native sign-in and trust prompts may require interaction. Missing hooks or transcripts are recorded as limitations rather than blocking reviewed attempts.
 
-Review the redacted native traces, output files, usage summary, note and exact pull request before sharing. Raw skill files require a separate opt-in. The donor fork, PR and accepted release assets are public. Acceptance records what was submitted. Anatomical accuracy, contacts, intersections and visual quality require separate evaluation.
+The helper collects, redacts, packages and validates the attempt, then shows one publication preview: the exact public files, evidence limitations, tool and skill disclosure, destinations and proposed PR. Approve that preview before any upload. Original private evidence stays local; raw skill files require an explicit opt-in. Owners contribute through a branch PR; other contributors use a fork. Submission can be retried from saved outputs without running the model again. The submitted files, PR and accepted release assets are public. Acceptance records what was submitted. Anatomical accuracy, contacts, intersections and visual quality require separate evaluation.
 
 ## Download the accepted starter
 
@@ -34,4 +36,4 @@ The artwork is `accepted-starter/artwork/sculpture.svg`. The scorecard is `accep
 
 ## Source and licensing
 
-The [kit source](https://github.com/philipbankier/agent-contribution-kit/commit/57916a1161430634a84eba4ee59f292dd8deace0) and the [toolchain pin](.github/contribute/toolchain.json) identify the dev.8 candidate. The repository’s definitions, documentation and workflows use the [MIT license](LICENSE). Contributed files and external assets retain their own licenses. Share only material you have permission to distribute.
+The [kit source](https://github.com/philipbankier/agent-contribution-kit/tree/v0.1.0-dev.9) and the [toolchain pin](.github/contribute/toolchain.json) identify the dev.9 prerelease. The repository’s definitions, documentation and workflows use the [MIT license](LICENSE). Contributed files and external assets retain their own licenses. Share only material you have permission to distribute.
