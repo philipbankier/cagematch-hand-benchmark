@@ -36,4 +36,4 @@ The artwork is `accepted-starter/artwork/sculpture.svg`. The scorecard is `accep
 
 ## Source and licensing
 
-The [kit source](https://github.com/philipbankier/agent-contribution-kit/tree/v0.1.0-dev.10) and the [toolchain pin](.github/contribute/toolchain.json) identify the dev.10 prerelease. The repository’s definitions, documentation and workflows use the [MIT license](LICENSE). Contributed files and external assets retain their own licenses. Share only material you have permission to distribute.
+The [kit source](https://github.com/philipbankier/agent-contribution-kit/tree/v0.1.0-dev.11) and the [toolchain pin](.github/contribute/toolchain.json) identify the dev.11 release. The repository’s definitions, documentation and workflows use the [MIT license](LICENSE). Contributed files and external assets retain their own licenses. Share only material you have permission to distribute.
