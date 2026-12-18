@@ -5,8 +5,8 @@ Paste this into your current Claude Code or Codex session. For a simpler trial c
 ```text
 Help me contribute to https://github.com/philipbankier/cagematch-hand-benchmark using cagematch-hand@video-required-v4.
 Verify and extract this kit, then follow skills/contribute-join/SKILL.md.
-https://github.com/philipbankier/agent-contribution-kit/releases/download/v0.1.0-dev.11/agent-contribution-kit-0.1.0-dev.11.zip
-SHA-256: 16916c71c5b70bd043753090608827c2e45d6b4f8b043e3bf32ec9912d67f3e3
+https://github.com/philipbankier/agent-contribution-kit/releases/download/v0.1.0-dev.12/agent-contribution-kit-0.1.0-dev.12.zip
+SHA-256: 6d87c2020424a32b6177c17207401b4eba91ef5d407f527cfce83ef65623187b
 
 Use my existing signed-in agent, selected model and effort, and authorized permissions. Preserve Persistent where supported. Do not change accounts, permissions or billing routes silently. If I’m in Claude’s Code tab, use the app directly. Ask only for a genuinely missing choice or required native permission; do not repeat known setup choices. Run the exact seed in a fresh session without a deadline unless I specify one.
 

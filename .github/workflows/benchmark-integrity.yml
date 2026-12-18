@@ -24,9 +24,9 @@ jobs:
 
           expected_pin = {
               "repository": "philipbankier/agent-contribution-kit",
-              "tag": "v0.1.0-dev.11",
-              "asset": "agent-contribution-kit-0.1.0-dev.11.zip",
-              "sha256": "16916c71c5b70bd043753090608827c2e45d6b4f8b043e3bf32ec9912d67f3e3"
+              "tag": "v0.1.0-dev.12",
+              "asset": "agent-contribution-kit-0.1.0-dev.12.zip",
+              "sha256": "6d87c2020424a32b6177c17207401b4eba91ef5d407f527cfce83ef65623187b"
           }
           tasks = {
               "tasks/impossible-sculpture/desktop-v4": [
